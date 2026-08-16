@@ -10,6 +10,8 @@ import time, os, psycopg
 db_url = os.getenv('DATABASE_URL', 'postgresql+psycopg://postgres:postgres@postgres:5432/churn_engine')
 # Convert alchemy URL format to psycopg format if needed
 psycopg_url = db_url.replace('postgresql+psycopg://', 'postgresql://')
+if psycopg_url.startswith('postgres://'):
+    psycopg_url = psycopg_url.replace('postgres://', 'postgresql://', 1)
 for i in range(30):
     try:
         conn = psycopg.connect(psycopg_url)
@@ -30,5 +32,7 @@ echo "Running initial database CSV data loader..."
 python -m database.loader
 
 # Start FastAPI Uvicorn Server
-echo "Starting FastAPI Uvicorn application server on 0.0.0.0:8000..."
-exec uvicorn backend.main:app --host 0.0.0.0 --port 8000
+PORT="${PORT:-8000}"
+echo "Starting FastAPI Uvicorn application server on 0.0.0.0:${PORT}..."
+exec uvicorn backend.main:app --host 0.0.0.0 --port "${PORT}"
+

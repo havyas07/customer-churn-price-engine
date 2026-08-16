@@ -7,6 +7,7 @@ Loads environment settings for database connection, ML model paths, CORS origins
 import os
 from typing import List
 from dotenv import load_dotenv
+from database.config import get_database_url
 
 # Load environment variables from .env file at project root
 root_dir = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
@@ -28,10 +29,7 @@ class Settings:
     ROOT_DIR: str = root_dir
 
     # Database
-    DATABASE_URL: str = os.getenv(
-        "DATABASE_URL",
-        "postgresql+psycopg://postgres:postgres@localhost:5432/churn_engine"
-    )
+    DATABASE_URL: str = get_database_url()
 
     # ML Models
     CHURN_MODEL_PATH: str = os.getenv(
