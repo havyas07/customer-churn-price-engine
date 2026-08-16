@@ -1,0 +1,204 @@
+{
+    "logistic_regression": [
+        {
+            "feature": "contract_type_2-Year",
+            "coefficient": -2.1197777417235493,
+            "odds_ratio": 0.12005830949925461,
+            "abs_importance": 2.1197777417235493
+        },
+        {
+            "feature": "contract_type_Month-to-month",
+            "coefficient": 1.384407332202388,
+            "odds_ratio": 3.9924590016087196,
+            "abs_importance": 1.384407332202388
+        },
+        {
+            "feature": "support_tickets_raised",
+            "coefficient": 0.7639352336107591,
+            "odds_ratio": 2.146707415429144,
+            "abs_importance": 0.7639352336107591
+        },
+        {
+            "feature": "usage_frequency",
+            "coefficient": -0.651947401903869,
+            "odds_ratio": 0.5210301330756432,
+            "abs_importance": 0.651947401903869
+        },
+        {
+            "feature": "tenure_months",
+            "coefficient": -0.6315366264270756,
+            "odds_ratio": 0.5317740348320944,
+            "abs_importance": 0.6315366264270756
+        },
+        {
+            "feature": "price_change_pct",
+            "coefficient": 0.5763793035655328,
+            "odds_ratio": 1.7795834206398775,
+            "abs_importance": 0.5763793035655328
+        },
+        {
+            "feature": "last_transaction_days_ago",
+            "coefficient": 0.4934838184645354,
+            "odds_ratio": 1.6380128305593824,
+            "abs_importance": 0.4934838184645354
+        },
+        {
+            "feature": "inactivity_ratio",
+            "coefficient": 0.4687361530450056,
+            "odds_ratio": 1.5979733227327542,
+            "abs_importance": 0.4687361530450056
+        },
+        {
+            "feature": "contract_type_1-Year",
+            "coefficient": -0.4103898574999123,
+            "odds_ratio": 0.6633915715361576,
+            "abs_importance": 0.4103898574999123
+        },
+        {
+            "feature": "monthly_charges",
+            "coefficient": 0.31730553562536634,
+            "odds_ratio": 1.3734221372177098,
+            "abs_importance": 0.31730553562536634
+        },
+        {
+            "feature": "spend_per_month",
+            "coefficient": -0.14248577760126802,
+            "odds_ratio": 0.8671998878671339,
+            "abs_importance": 0.14248577760126802
+        },
+        {
+            "feature": "total_spend",
+            "coefficient": -0.07706059113255946,
+            "odds_ratio": 0.9258337545912086,
+            "abs_importance": 0.07706059113255946
+        },
+        {
+            "feature": "discount_applied_pct",
+            "coefficient": -0.0029247267616880593,
+            "odds_ratio": 0.9970795460849758,
+            "abs_importance": 0.0029247267616880593
+        },
+        {
+            "feature": "support_ticket_rate",
+            "coefficient": 0.0020687671724736196,
+            "odds_ratio": 1.0020709085476949,
+            "abs_importance": 0.0020687671724736196
+        }
+    ],
+    "random_forest": [
+        {
+            "feature": "contract_type_Month-to-month",
+            "importance": 0.12800310012405883
+        },
+        {
+            "feature": "inactivity_ratio",
+            "importance": 0.12588663439465206
+        },
+        {
+            "feature": "last_transaction_days_ago",
+            "importance": 0.11750355058525057
+        },
+        {
+            "feature": "support_ticket_rate",
+            "importance": 0.11412494745037174
+        },
+        {
+            "feature": "price_change_pct",
+            "importance": 0.09074759817575065
+        },
+        {
+            "feature": "total_spend",
+            "importance": 0.06881160851948946
+        },
+        {
+            "feature": "contract_type_2-Year",
+            "importance": 0.06802182424715185
+        },
+        {
+            "feature": "usage_frequency",
+            "importance": 0.05766502476866307
+        },
+        {
+            "feature": "tenure_months",
+            "importance": 0.049894662649386794
+        },
+        {
+            "feature": "support_tickets_raised",
+            "importance": 0.04813352163332547
+        },
+        {
+            "feature": "spend_per_month",
+            "importance": 0.04565413642460018
+        },
+        {
+            "feature": "monthly_charges",
+            "importance": 0.044104424546289704
+        },
+        {
+            "feature": "contract_type_1-Year",
+            "importance": 0.026937555357833508
+        },
+        {
+            "feature": "discount_applied_pct",
+            "importance": 0.014511411123176134
+        }
+    ],
+    "gradient_boosting": [
+        {
+            "feature": "support_ticket_rate",
+            "importance": 0.15640285117402752
+        },
+        {
+            "feature": "price_change_pct",
+            "importance": 0.13761293706494632
+        },
+        {
+            "feature": "contract_type_Month-to-month",
+            "importance": 0.13195347438103425
+        },
+        {
+            "feature": "inactivity_ratio",
+            "importance": 0.1280245411582899
+        },
+        {
+            "feature": "last_transaction_days_ago",
+            "importance": 0.11057240108651828
+        },
+        {
+            "feature": "usage_frequency",
+            "importance": 0.07568410240870607
+        },
+        {
+            "feature": "total_spend",
+            "importance": 0.06362189649647276
+        },
+        {
+            "feature": "spend_per_month",
+            "importance": 0.05755595640922439
+        },
+        {
+            "feature": "monthly_charges",
+            "importance": 0.05121001565342953
+        },
+        {
+            "feature": "support_tickets_raised",
+            "importance": 0.034352539765007545
+        },
+        {
+            "feature": "tenure_months",
+            "importance": 0.027197154282419967
+        },
+        {
+            "feature": "discount_applied_pct",
+            "importance": 0.01083054475623911
+        },
+        {
+            "feature": "contract_type_2-Year",
+            "importance": 0.010073659850786043
+        },
+        {
+            "feature": "contract_type_1-Year",
+            "importance": 0.004907925512898385
+        }
+    ]
+}

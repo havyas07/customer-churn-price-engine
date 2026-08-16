@@ -1,0 +1,6 @@
+{
+    "mae": 0.0177,
+    "rmse": 0.0223,
+    "pearson_correlation": 0.9993,
+    "num_products_modeled": 50
+}

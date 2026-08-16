@@ -1,0 +1,51 @@
+product_id,product_category,base_price,true_elasticity,base_demand
+PROD_001,Beauty & Personal Care,376.72,-1.265,223
+PROD_002,Sports & Outdoors,1031.23,-1.658,582
+PROD_003,Fashion & Apparel,922.8,-0.362,569
+PROD_004,Sports & Outdoors,1253.13,-0.632,1423
+PROD_005,Sports & Outdoors,276.58,-0.912,1453
+PROD_006,Home & Kitchen,598.77,-1.981,381
+PROD_007,Fashion & Apparel,289.71,-1.937,1996
+PROD_008,Fashion & Apparel,1137.93,-2.411,607
+PROD_009,Fashion & Apparel,649.23,-0.937,1956
+PROD_010,Sports & Outdoors,327.75,-2.256,881
+PROD_011,Beauty & Personal Care,860.2,-1.533,163
+PROD_012,Fashion & Apparel,66.34,-2.056,756
+PROD_013,Sports & Outdoors,1266.58,-0.529,1305
+PROD_014,Home & Kitchen,685.64,-1.454,1393
+PROD_015,Beauty & Personal Care,604.82,-1.261,1109
+PROD_016,Home & Kitchen,1391.46,-0.97,951
+PROD_017,Beauty & Personal Care,1096.36,-2.193,1150
+PROD_018,Sports & Outdoors,503.28,-1.17,1226
+PROD_019,Electronics,864.26,-1.312,254
+PROD_020,Beauty & Personal Care,790.83,-2.053,802
+PROD_021,Home & Kitchen,1442.53,-0.426,560
+PROD_022,Sports & Outdoors,1269.91,-1.182,1626
+PROD_023,Beauty & Personal Care,1126.03,-0.971,994
+PROD_024,Electronics,818.74,-0.563,1969
+PROD_025,Electronics,888.39,-1.126,858
+PROD_026,Fashion & Apparel,1448.58,-1.85,1651
+PROD_027,Fashion & Apparel,918.41,-2.268,1617
+PROD_028,Home & Kitchen,428.48,-1.496,386
+PROD_029,Beauty & Personal Care,458.48,-2.019,1066
+PROD_030,Beauty & Personal Care,264.6,-1.584,1422
+PROD_031,Fashion & Apparel,43.14,-0.557,1731
+PROD_032,Beauty & Personal Care,646.63,-1.786,719
+PROD_033,Beauty & Personal Care,604.42,-2.231,518
+PROD_034,Electronics,454.36,-1.716,1451
+PROD_035,Fashion & Apparel,40.84,-0.505,1638
+PROD_036,Sports & Outdoors,314.29,-1.901,762
+PROD_037,Fashion & Apparel,1072.79,-1.075,283
+PROD_038,Sports & Outdoors,1189.46,-2.499,1887
+PROD_039,Electronics,916.82,-1.724,855
+PROD_040,Home & Kitchen,1390.93,-1.829,1084
+PROD_041,Beauty & Personal Care,983.59,-2.138,1692
+PROD_042,Electronics,1374.14,-1.325,1384
+PROD_043,Beauty & Personal Care,1278.06,-1.433,1497
+PROD_044,Home & Kitchen,685.19,-0.977,497
+PROD_045,Home & Kitchen,161.21,-1.907,1129
+PROD_046,Electronics,568.81,-1.963,1422
+PROD_047,Home & Kitchen,1009.89,-2.13,534
+PROD_048,Sports & Outdoors,1005.57,-2.019,432
+PROD_049,Home & Kitchen,895.12,-1.272,1966
+PROD_050,Beauty & Personal Care,426.59,-1.612,1082
