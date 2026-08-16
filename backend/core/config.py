@@ -43,9 +43,14 @@ class Settings:
 
     # CORS
     CORS_ORIGINS: List[str] = get_env_list(
-        "CORS_ORIGINS",
-        ["http://localhost:5173", "http://127.0.0.1:5173", "http://localhost:3000"]
-    )
+    "CORS_ORIGINS",
+    [
+        "http://localhost:5173",
+        "http://127.0.0.1:5173",
+        "http://localhost:3000",
+        "https://customer-churn-price-engine.vercel.app"
+    ]
+)
 
     # Risk Thresholds
     RISK_THRESHOLDS = {
