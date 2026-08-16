@@ -19,7 +19,7 @@ Production-ready container orchestration guide for the **Customer Churn & Price 
          |                             |                              |
          +-----------------------------+                              v
          | (persistent volume)         |                       Browser calls
-  postgres_data:/var/lib/postgresql/data  +-- ML models (joblib)  http://localhost:8000
+  postgres_data:/var/lib/postgresql/data  +-- ML models (joblib)  https://customer-churn-price-engine.onrender.com
 ```
 
 ---
@@ -52,9 +52,9 @@ docker compose ps
 ### Access Points
 
 - **React Dashboard**: [http://localhost:5173](http://localhost:5173)
-- **FastAPI API Root**: [http://localhost:8000](http://localhost:8000)
-- **Interactive Swagger Documentation**: [http://localhost:8000/docs](http://localhost:8000/docs)
-- **Application Health Check**: [http://localhost:8000/health](http://localhost:8000/health)
+- **FastAPI API Root**: [https://customer-churn-price-engine.onrender.com](https://customer-churn-price-engine.onrender.com)
+- **Interactive Swagger Documentation**: [https://customer-churn-price-engine.onrender.com/docs](https://customer-churn-price-engine.onrender.com/docs)
+- **Application Health Check**: [https://customer-churn-price-engine.onrender.com/health](https://customer-churn-price-engine.onrender.com/health)
 
 ---
 
